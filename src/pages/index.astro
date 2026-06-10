@@ -1,0 +1,43 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Header from '../components/Header.astro';
+import Hero from '../components/Hero.astro';
+import ServicesSection from '../components/ServicesSection.astro';
+import FeaturesSection from '../components/FeaturesSection.astro';
+import ProgressSection from '../components/ProgressSection.astro';
+import TeamSection from '../components/TeamSection.astro';
+import CTASection from '../components/CTASection.astro';
+import SeparatorSection from '../components/SeparatorSection.astro';
+import Footer from '../components/Footer.astro';
+---
+<Layout title="Cleaning Company – Service Master">
+  <div class="mkd-wrapper">
+    <div class="mkd-wrapper-inner">
+
+      <Header />
+
+      <div class="mkd-content" style="margin-top: -100px">
+        <div class="mkd-content-inner">
+          <div class="mkd-full-width">
+            <div class="mkd-full-width-inner">
+              <section class="wpb-content-wrapper">
+
+                <Hero />
+                <ServicesSection />
+                <SeparatorSection />
+                <FeaturesSection />
+                <ProgressSection />
+                <TeamSection />
+                <CTASection />
+
+              </section>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <Footer />
+
+    </div>
+  </div>
+</Layout>

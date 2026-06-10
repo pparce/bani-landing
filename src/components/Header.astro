@@ -1,0 +1,76 @@
+---
+const navItems = [
+  { label: 'Home', href: '/' },
+  { label: 'Pages', href: '#' },
+  { label: 'Portfolio', href: '#' },
+  { label: 'Blog', href: '#' },
+  { label: 'Shop', href: '#' },
+  { label: 'Elements', href: '#' },
+];
+---
+<header class="mkd-page-header">
+  <div class="mkd-menu-area">
+    <div class="mkd-vertical-align-containers">
+
+      <!-- Logo -->
+      <div class="mkd-position-left">
+        <div class="mkd-position-left-inner">
+          <div class="mkd-logo-wrapper">
+            <a href="/" style="height:38px;">
+              <img
+                height="76"
+                width="528"
+                class="mkd-normal-logo"
+                src="/assets/images/logo-light.png"
+                alt="Service Master logo"
+              />
+            </a>
+          </div>
+        </div>
+
+        <!-- Desktop navigation -->
+        <nav class="mkd-main-menu mkd-drop-down mkd-default-nav" aria-label="Main Menu">
+          <ul class="clearfix">
+            {navItems.map((item) => (
+              <li class="menu-item">
+                <a href={item.href}>
+                  <span class="item_outer">
+                    <span class="item_inner">
+                      <span class="item_text">{item.label}</span>
+                    </span>
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      </div>
+
+      <!-- Right side: search icon + cart -->
+      <div class="mkd-position-right">
+        <div class="mkd-position-right-inner">
+          <a href="#" class="mkd-search-opener" aria-label="Open search">
+            <span class="mkd-search-opener-icon icon_search"></span>
+          </a>
+          <a href="#" class="mkd-side-menu-button-opener" aria-label="Open side menu">
+            <span class="mkd-side-menu-icon"></span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</header>
+
+<!-- Mobile navigation -->
+<nav class="mkd-mobile-nav" role="navigation" aria-label="Mobile Menu">
+  <div class="mkd-grid">
+    <ul>
+      {navItems.map((item) => (
+        <li class="menu-item">
+          <a href={item.href}><span>{item.label}</span></a>
+        </li>
+      ))}
+    </ul>
+  </div>
+</nav>

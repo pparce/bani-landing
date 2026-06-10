@@ -1,0 +1,163 @@
+---
+const aboutLinks = [
+  { label: 'Company History', href: '#' },
+  { label: 'About Us', href: '#' },
+  { label: 'Our Team', href: '#' },
+  { label: 'Our Process', href: '#' },
+  { label: 'Our Projects', href: '#' },
+  { label: 'Pricing Plans', href: '#' },
+];
+
+const usefulLinks = [
+  { label: 'Contact Us', href: '#' },
+  { label: 'Our Clients', href: '#' },
+  { label: 'FAQ', href: '#' },
+  { label: 'Get In Touch', href: '#' },
+  { label: 'Product List', href: '#' },
+  { label: 'Pricing Plans', href: '#' },
+];
+
+const additionalLinks = [
+  { label: 'Latest Posts', href: '#' },
+  { label: 'Coming Soon', href: '#' },
+  { label: 'About Us – Parallax', href: '#' },
+  { label: 'Cart', href: '#' },
+  { label: 'Checkout', href: '#' },
+  { label: 'Wishlist', href: '#' },
+];
+---
+<footer class="mkd-page-footer">
+  <div class="mkd-footer-inner clearfix">
+
+    <!-- Footer Top -->
+    <div class="mkd-footer-top-holder">
+      <div class="mkd-footer-top mkd-footer-top-full mkd-footer-top-aligment-left">
+        <div class="mkd-grid-row mkd-footer-top-four-cols">
+
+          <!-- Column 1: About Company -->
+          <div class="mkd-grid-col-3">
+            <div class="widget mkd-footer-column-1">
+              <h5 class="mkd-footer-widget-title">About Company</h5>
+              <ul class="menu" style="list-style:none; padding:0;">
+                {aboutLinks.map((link) => (
+                  <li><a href={link.href}>{link.label}</a></li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          <!-- Column 2: Useful Information -->
+          <div class="mkd-grid-col-3">
+            <div class="widget mkd-footer-column-2">
+              <h5 class="mkd-footer-widget-title">Useful Information</h5>
+              <ul class="menu" style="list-style:none; padding:0;">
+                {usefulLinks.map((link) => (
+                  <li><a href={link.href}>{link.label}</a></li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          <!-- Column 3: Additional Links -->
+          <div class="mkd-grid-col-3">
+            <div class="widget mkd-footer-column-3">
+              <h5 class="mkd-footer-widget-title">Additional Links</h5>
+              <ul class="menu" style="list-style:none; padding:0;">
+                {additionalLinks.map((link) => (
+                  <li><a href={link.href}>{link.label}</a></li>
+                ))}
+              </ul>
+            </div>
+          </div>
+
+          <!-- Column 4: Contact Form -->
+          <div class="mkd-grid-col-3">
+            <div class="widget mkd-footer-column-4">
+              <h2 style="color:#fff;">Questions?</h2>
+              <div class="mkd-separator" style="border-color:#fff; border-style:solid; width:75px; border-bottom-width:2px; margin:10px 0 20px;"></div>
+              <form class="mkd-contact-form" action="#" method="post">
+                <p>
+                  <input
+                    type="email"
+                    name="your-email"
+                    placeholder="Your Email address"
+                    class="wpcf7-form-control wpcf7-text"
+                    style="width:100%; padding:10px; margin-bottom:10px; background:transparent; border:1px solid rgba(255,255,255,0.3); color:#fff;"
+                  />
+                </p>
+                <p>
+                  <textarea
+                    name="your-message"
+                    rows="3"
+                    placeholder="Write your Question here..."
+                    class="wpcf7-form-control wpcf7-textarea"
+                    style="width:100%; padding:10px; margin-bottom:10px; background:transparent; border:1px solid rgba(255,255,255,0.3); color:#fff;"
+                  ></textarea>
+                </p>
+                <input
+                  type="submit"
+                  value="SUBSCRIBE"
+                  class="wpcf7-form-control wpcf7-submit"
+                  style="cursor:pointer;"
+                />
+              </form>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer Bottom -->
+    <div class="mkd-footer-bottom-holder mkd-footer-bottom-enable-border">
+      <div class="mkd-footer-bottom-holder-inner">
+        <div class="mkd-grid-row mkd-footer-bottom-three-cols">
+
+          <!-- Bottom Left: Footer Logo -->
+          <div class="mkd-grid-col-3 mkd-left">
+            <div class="widget mkd-footer-bottom-left">
+              <div style="margin-top:20px;">
+                <a href="/">
+                  <img
+                    src="/assets/images/footer-logo.png"
+                    alt="Service Master footer logo"
+                    loading="lazy"
+                  />
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Center: About text -->
+          <div class="mkd-grid-col-6 mkd-left">
+            <div class="widget mkd-footer-text">
+              <h5 class="mkd-footer-widget-title">About Our Company</h5>
+              <div style="margin-top:-15px; text-align:left;">
+                Lorem ipsum dolor sit amet, ubique dictas in semei tanta argumentum. Mundi eu sea,
+                liber option alidenique sercivi. An duo lorem altera gloriatur. No imperdiet adver
+                sarium pro. No sit sumo lorem. Mei ea eius elitr consequ untur.
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Right: Discounts button -->
+          <div class="mkd-grid-col-3 mkd-left">
+            <div class="widget mkd-footer-bottom-right">
+              <h5 class="mkd-footer-widget-title">Check Out The Best Discounts</h5>
+              <a
+                href="#"
+                class="mkd-btn mkd-btn-solid mkd-btn-medium mkd-btn-hover-solid"
+                style="color:#ffffff; background-color:#454545; border-color:#454545;"
+              >
+                <span class="mkd-btn-text">DISCOUNTS</span>
+                <span class="mkd-btn-helper" style="background-color:#4d4d4d;"></span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</footer>

@@ -1,0 +1,51 @@
+---
+const progressBars = [
+  { title: 'Scheduled Daily Service', percent: 67 },
+  { title: 'Marketing', percent: 90 },
+  { title: 'Development', percent: 77 },
+  { title: 'Customer Satisfaction', percent: 95 },
+];
+---
+<section class="vc_row wpb_row vc_row-fluid mkd-section mkd-content-aligment-left">
+  <div class="clearfix mkd-full-section-inner">
+    <div class="wpb_column vc_col-sm-12">
+      <div class="vc_column-inner">
+        <div class="wpb_wrapper">
+          <div class="mkd-elements-holder mkd-responsive-mode-1024">
+
+            <div
+              class="mkd-elements-holder-item mkd-width-1-1"
+              style="background-color:#0a847a; padding:142px 11%;"
+            >
+              <div class="mkd-elements-holder-item-inner">
+                <div class="mkd-elements-holder-item-content">
+                  <div class="mkd-elements-holder-item-content-inner">
+
+                    {progressBars.map((bar) => (
+                      <div class="mkd-progress-bar" style="margin-bottom:30px;">
+                        <h6 class="mkd-progress-title-holder clearfix">
+                          <span class="mkd-progress-title" style="color:#ffffff;">{bar.title}</span>
+                          <span class="mkd-progress-number-wrapper" style="float:right;">
+                            <span class="mkd-percent" style="color:#ffffff;">{bar.percent}%</span>
+                          </span>
+                        </h6>
+                        <div class="mkd-progress-content-outer" style="background-color:rgba(242,242,242,0.3); height:6px; border-radius:3px; margin-top:8px;">
+                          <div
+                            class="mkd-progress-content"
+                            style={`background-color:#ffe361; width:${bar.percent}%; height:100%; border-radius:3px;`}
+                          ></div>
+                        </div>
+                      </div>
+                    ))}
+
+                  </div>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

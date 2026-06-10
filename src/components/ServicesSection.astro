@@ -1,0 +1,82 @@
+---
+// "Make it shine!" section with icon services
+const services = [
+  {
+    icon: 'fa fa-tint',
+    title: 'Interior & Exterior Cleaning',
+    text: 'Lorem ipsum gravida nibh vel velit auctor aliqunean sollicitudinlorem quis bibendum auci elit consequat.',
+    bgColor: '#da3a10',
+  },
+  {
+    icon: 'fa fa-star',
+    title: 'Deep Cleaning Service',
+    text: 'Lorem ipsum gravida nibh vel velit auctor aliqunean sollicitudinlorem quis bibendum auci elit consequat.',
+    bgColor: '#0a847a',
+  },
+  {
+    icon: 'fa fa-home',
+    title: 'Home & Office Cleaning',
+    text: 'Lorem ipsum gravida nibh vel velit auctor aliqunean sollicitudinlorem quis bibendum auci elit consequat.',
+    bgColor: '#5b7d87',
+  },
+];
+---
+<section class="vc_row wpb_row vc_row-fluid mkd-section" style="background-color:#ffffff;">
+  <div class="clearfix mkd-full-section-inner">
+    <div class="wpb_column vc_col-sm-12">
+      <div class="vc_column-inner">
+        <div class="wpb_wrapper">
+
+          <!-- Intro text block -->
+          <div class="mkd-elements-holder-item" style="padding: 92px 10% 90px 12%; background-color:#ffffff;">
+            <h1>Make it shine!</h1>
+            <img
+              width="172"
+              height="12"
+              src="/assets/images/h6-img-2.png"
+              alt="decoration"
+              loading="lazy"
+            />
+            <h4 style="margin-top:20px;">
+              Lorem ipsum dolor sit amet, his in zril singulis, decore commodo intellegebat no eam.
+              Mei te recusabo posidonium, ei vis.
+            </h4>
+            <div style="height:40px;"></div>
+            <a href="#" class="mkd-btn mkd-btn-solid mkd-btn-medium mkd-btn-hover-solid">
+              <span class="mkd-btn-text">About the team</span>
+              <span class="mkd-btn-helper"></span>
+            </a>
+          </div>
+
+          <!-- Service icon cards -->
+          <div style="display:flex; flex-wrap:wrap;">
+            {services.map((service) => (
+              <div
+                class="mkd-elements-holder-item mkd-width-1-2"
+                style={`background-color:${service.bgColor}; padding:110px 21%;`}
+              >
+                <div class="mkd-iwt clearfix mkd-iwt-icon-top mkd-iwt-icon-large" style="text-align:center;">
+                  <div class="mkd-iwt-icon-holder">
+                    <span class="mkd-icon-shortcode normal" data-color="#ffffff">
+                      <i class={`mkd-icon-font-awesome ${service.icon} mkd-icon-element`}
+                         style="color:#ffffff; font-size:60px;"></i>
+                    </span>
+                  </div>
+                  <div class="mkd-iwt-content-holder">
+                    <div class="mkd-iwt-title-holder">
+                      <h3 class="mkd-iwt-title" style="color:#ffffff;">{service.title}</h3>
+                    </div>
+                    <div class="mkd-iwt-text-holder">
+                      <p style="color:#ffffff;">{service.text}</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            ))}
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

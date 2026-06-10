@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(Get-Content \"c:\\\\Users\\\\Administrator\\\\Downloads\\\\bani\\\\Cleaning Company – Service Master_files\\\\style.css\" -TotalCount 50)"
+    ]
+  }
+}
