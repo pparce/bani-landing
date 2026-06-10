@@ -1,3 +1,5 @@
+@import "tailwindcss";
+
 *,
 *::before,
 *::after {
@@ -42,4 +44,11 @@ body {
   .mkd-mobile-nav.is-open {
     display: block !important;
   }
+
+}
+
+
+.hachi-font {
+    font-family: "Hachi Maru Pop", cursive;
+    font-weight: 400;
 }

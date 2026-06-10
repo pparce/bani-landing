@@ -1,5 +1,7 @@
 ---
 import BodyImports from "../components/BodyImports.astro";
+import Footer from "../components/Footer.astro";
+import Header from "../components/Header.astro";
 import "../styles/global.css";
 
 interface Props {
@@ -16,7 +18,87 @@ const { title = "Impresa di pulizie – Service Master" } = Astro.props;
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <title>{title}</title>
 
-        <script is:inline>function setREVStartSize(e){window.RSIW=window.RSIW===undefined?window.innerWidth:window.RSIW;window.RSIH=window.RSIH===undefined?window.innerHeight:window.RSIH;try{var pw=document.getElementById(e.c).parentNode.offsetWidth,newh;pw=pw===0||isNaN(pw)||(e.l=="fullwidth"||e.layout=="fullwidth")?window.RSIW:pw;e.tabw=e.tabw===undefined?0:parseInt(e.tabw);e.thumbw=e.thumbw===undefined?0:parseInt(e.thumbw);e.tabh=e.tabh===undefined?0:parseInt(e.tabh);e.thumbh=e.thumbh===undefined?0:parseInt(e.thumbh);e.tabhide=e.tabhide===undefined?0:parseInt(e.tabhide);e.thumbhide=e.thumbhide===undefined?0:parseInt(e.thumbhide);e.mh=e.mh===undefined||e.mh==""||e.mh==="auto"?0:parseInt(e.mh,0);if(e.layout==="fullscreen"||e.l==="fullscreen")newh=Math.max(e.mh,window.RSIH);else{e.gw=Array.isArray(e.gw)?e.gw:[e.gw];for(var i in e.rl)if(e.gw[i]===undefined||e.gw[i]===0)e.gw[i]=e.gw[i-1];e.gh=e.el===undefined||e.el===""||( Array.isArray(e.el)&&e.el.length==0)?e.gh:e.el;e.gh=Array.isArray(e.gh)?e.gh:[e.gh];for(var i in e.rl)if(e.gh[i]===undefined||e.gh[i]===0)e.gh[i]=e.gh[i-1];var nl=new Array(e.rl.length),ix=0,sl;e.tabw=e.tabhide>=pw?0:e.tabw;e.thumbw=e.thumbhide>=pw?0:e.thumbw;e.tabh=e.tabhide>=pw?0:e.tabh;e.thumbh=e.thumbhide>=pw?0:e.thumbh;for(var i in e.rl)nl[i]=e.rl[i]<window.RSIW?0:e.rl[i];sl=nl[0];for(var i in nl)if(sl>nl[i]&&nl[i]>0){sl=nl[i];ix=i;}var m=pw>(e.gw[ix]+e.tabw+e.thumbw)?1:(pw-(e.tabw+e.thumbw))/(e.gw[ix]);newh=(e.gh[ix]*m)+(e.tabh+e.thumbh);}var el=document.getElementById(e.c);if(el!==null&&el)el.style.height=newh+"px";el=document.getElementById(e.c+"_wrapper");if(el!==null&&el){el.style.height=newh+"px";el.style.display="block";}}catch(e){console.log("Failure at Presize of Slider:"+e);}}</script>
+        <script is:inline>
+            function setREVStartSize(e) {
+                window.RSIW =
+                    window.RSIW === undefined ? window.innerWidth : window.RSIW;
+                window.RSIH =
+                    window.RSIH === undefined
+                        ? window.innerHeight
+                        : window.RSIH;
+                try {
+                    var pw = document.getElementById(e.c).parentNode
+                            .offsetWidth,
+                        newh;
+                    pw =
+                        pw === 0 ||
+                        isNaN(pw) ||
+                        e.l == "fullwidth" ||
+                        e.layout == "fullwidth"
+                            ? window.RSIW
+                            : pw;
+                    e.tabw = e.tabw === undefined ? 0 : parseInt(e.tabw);
+                    e.thumbw = e.thumbw === undefined ? 0 : parseInt(e.thumbw);
+                    e.tabh = e.tabh === undefined ? 0 : parseInt(e.tabh);
+                    e.thumbh = e.thumbh === undefined ? 0 : parseInt(e.thumbh);
+                    e.tabhide =
+                        e.tabhide === undefined ? 0 : parseInt(e.tabhide);
+                    e.thumbhide =
+                        e.thumbhide === undefined ? 0 : parseInt(e.thumbhide);
+                    e.mh =
+                        e.mh === undefined || e.mh == "" || e.mh === "auto"
+                            ? 0
+                            : parseInt(e.mh, 0);
+                    if (e.layout === "fullscreen" || e.l === "fullscreen")
+                        newh = Math.max(e.mh, window.RSIH);
+                    else {
+                        e.gw = Array.isArray(e.gw) ? e.gw : [e.gw];
+                        for (var i in e.rl)
+                            if (e.gw[i] === undefined || e.gw[i] === 0)
+                                e.gw[i] = e.gw[i - 1];
+                        e.gh =
+                            e.el === undefined ||
+                            e.el === "" ||
+                            (Array.isArray(e.el) && e.el.length == 0)
+                                ? e.gh
+                                : e.el;
+                        e.gh = Array.isArray(e.gh) ? e.gh : [e.gh];
+                        for (var i in e.rl)
+                            if (e.gh[i] === undefined || e.gh[i] === 0)
+                                e.gh[i] = e.gh[i - 1];
+                        var nl = new Array(e.rl.length),
+                            ix = 0,
+                            sl;
+                        e.tabw = e.tabhide >= pw ? 0 : e.tabw;
+                        e.thumbw = e.thumbhide >= pw ? 0 : e.thumbw;
+                        e.tabh = e.tabhide >= pw ? 0 : e.tabh;
+                        e.thumbh = e.thumbhide >= pw ? 0 : e.thumbh;
+                        for (var i in e.rl)
+                            nl[i] = e.rl[i] < window.RSIW ? 0 : e.rl[i];
+                        sl = nl[0];
+                        for (var i in nl)
+                            if (sl > nl[i] && nl[i] > 0) {
+                                sl = nl[i];
+                                ix = i;
+                            }
+                        var m =
+                            pw > e.gw[ix] + e.tabw + e.thumbw
+                                ? 1
+                                : (pw - (e.tabw + e.thumbw)) / e.gw[ix];
+                        newh = e.gh[ix] * m + (e.tabh + e.thumbh);
+                    }
+                    var el = document.getElementById(e.c);
+                    if (el !== null && el) el.style.height = newh + "px";
+                    el = document.getElementById(e.c + "_wrapper");
+                    if (el !== null && el) {
+                        el.style.height = newh + "px";
+                        el.style.display = "block";
+                    }
+                } catch (e) {
+                    console.log("Failure at Presize of Slider:" + e);
+                }
+            }
+        </script>
 
         <!-- Google Fonts: Lato + Poppins -->
         <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -151,6 +233,12 @@ const { title = "Impresa di pulizie – Service Master" } = Astro.props;
                 display: none !important;
             }
         </style>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Hachi+Maru+Pop&display=swap"
+            rel="stylesheet"
+        />
     </head>
     <body
         class="page-template page-template-full-width page-template-full-width-php page page-id-12706 theme-servicemaster mkd-core-1.2.1 woocommerce-js servicemaster-ver-1.4 mkd-smooth-page-transitions mkd-mimic-ajax mkd-grid-1300 mkd-blog-installed mkd-boxed-widgets mkd-fullwidth-footer mkd-header-standard mkd-sticky-header-on-scroll-up mkd-default-mobile-header mkd-sticky-up-mobile-header mkd-dropdown-default mkd-full-width-wide-menu mkd-header-standard-shadow-disable mkd-header-standard-in-grid-shadow-disable mkd-fullscreen-search mkd-fullscreen-search-with-bg-image mkd-search-fade mkd-side-menu-slide-from-right mkd-woocommerce-columns-4 mkd-woo-single-has-zoom mkd-woo-single-has-pretty-photo wpb-js-composer js-comp-ver-6.10.0 vc_responsive elementor-default elementor-kit-16176"
@@ -168,41 +256,74 @@ const { title = "Impresa di pulizie – Service Master" } = Astro.props;
             </div>
             <div id="text-14" class="widget mkd-sidearea widget_text">
                 <div class="textwidget">
-                    <a href="#"><img src="/assets/images/logo-sidearea.png" alt="a" /></a>
+                    <a href="#"
+                        ><img
+                            src="/assets/images/logo-sidearea.png"
+                            alt="a"
+                        /></a
+                    >
                 </div>
             </div>
             <div id="text-17" class="widget mkd-sidearea widget_text">
                 <div class="textwidget">
                     <div style="margin-top:-7px;">
-                        Offriamo servizi professionali con attenzione, precisione e un team pronto a intervenire rapidamente in ogni ambiente.
+                        Offriamo servizi professionali con attenzione,
+                        precisione e un team pronto a intervenire rapidamente in
+                        ogni ambiente.
                     </div>
                 </div>
             </div>
             <div id="text-16" class="widget mkd-sidearea widget_text">
                 <div class="textwidget">
                     <div style="margin-top:25px;">
-                        <div class="mkd-iwt clearfix mkd-iwt-icon-left mkd-iwt-icon-tiny">
+                        <div
+                            class="mkd-iwt clearfix mkd-iwt-icon-left mkd-iwt-icon-tiny"
+                        >
                             <div class="mkd-iwt-icon-holder">
-                                <span class="mkd-icon-shortcode normal" data-color="#cdcdcd">
-                                    <i class="mkd-icon-font-awesome fa fa-phone-square mkd-icon-element" style="color:#cdcdcd;font-size:21px"></i>
+                                <span
+                                    class="mkd-icon-shortcode normal"
+                                    data-color="#cdcdcd"
+                                >
+                                    <i
+                                        class="mkd-icon-font-awesome fa fa-phone-square mkd-icon-element"
+                                        style="color:#cdcdcd;font-size:21px"
+                                    ></i>
                                 </span>
                             </div>
-                            <div class="mkd-iwt-content-holder" style="padding:5px 0px 0px 40px">
+                            <div
+                                class="mkd-iwt-content-holder"
+                                style="padding:5px 0px 0px 40px"
+                            >
                                 <div class="mkd-iwt-title-holder">
-                                    <h6 class="mkd-iwt-title">1-677-124-44227</h6>
+                                    <h6 class="mkd-iwt-title">
+                                        1-677-124-44227
+                                    </h6>
                                 </div>
                                 <div class="mkd-iwt-text-holder"><p></p></div>
                             </div>
                         </div>
-                        <div class="mkd-iwt clearfix mkd-iwt-icon-left mkd-iwt-icon-tiny">
+                        <div
+                            class="mkd-iwt clearfix mkd-iwt-icon-left mkd-iwt-icon-tiny"
+                        >
                             <div class="mkd-iwt-icon-holder">
-                                <span class="mkd-icon-shortcode normal" data-color="#cdcdcd">
-                                    <i class="mkd-icon-font-awesome fa fa-envelope mkd-icon-element" style="color:#cdcdcd;font-size:21px"></i>
+                                <span
+                                    class="mkd-icon-shortcode normal"
+                                    data-color="#cdcdcd"
+                                >
+                                    <i
+                                        class="mkd-icon-font-awesome fa fa-envelope mkd-icon-element"
+                                        style="color:#cdcdcd;font-size:21px"
+                                    ></i>
                                 </span>
                             </div>
-                            <div class="mkd-iwt-content-holder" style="padding:5px 0px 0px 40px">
+                            <div
+                                class="mkd-iwt-content-holder"
+                                style="padding:5px 0px 0px 40px"
+                            >
                                 <div class="mkd-iwt-title-holder">
-                                    <h6 class="mkd-iwt-title">info@servicemaster.com</h6>
+                                    <h6 class="mkd-iwt-title">
+                                        info@servicemaster.com
+                                    </h6>
                                 </div>
                                 <div class="mkd-iwt-text-holder"><p></p></div>
                             </div>
@@ -220,8 +341,15 @@ const { title = "Impresa di pulizie – Service Master" } = Astro.props;
                 </div>
             </div>
         </div>
+        <div class="mkd-wrapper">
+            <div class="mkd-cover"></div>
+            <div class="mkd-wrapper-inner">
+                <Header />
 
-        <slot />
-        <BodyImports />
+                <slot />
+                <BodyImports />
+                <Footer />
+            </div>
+        </div>
     </body>
 </html>
