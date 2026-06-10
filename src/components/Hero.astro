@@ -1,35 +1,198 @@
 ---
-// Hero slider section - static version of the Revolution Slider
+const slides = [
+  {
+    title: "Impresa di pulizie",
+    subtitle: "Specialisti in pulizie rapide per case e aziende",
+    image: "https://servicemaster.qodeinteractive.com/wp-content/uploads/2017/03/h6-slider-background-img.jpg",
+    buttonClass: "mkd-btn mkd-btn-white mkd-btn-medium mkd-btn-hover-solid"
+  },
+  {
+    title: "Squadra esperta e veloce",
+    subtitle: "Interventi professionali con risultati immediati",
+    image: "https://servicemaster.qodeinteractive.com/wp-content/uploads/2017/04/h6-slide-2-background-img.jpg",
+    buttonClass: "mkd-btn mkd-btn-solid mkd-btn-medium mkd-btn-hover-solid"
+  },
+  {
+    title: "Attrezzature professionali",
+    subtitle: "Tecnologia moderna per una pulizia impeccabile",
+    image: "https://servicemaster.qodeinteractive.com/wp-content/uploads/2017/04/h6-slide-3-background-img.jpg",
+    buttonClass: "mkd-btn mkd-btn-solid mkd-btn-medium mkd-btn-hover-solid"
+  }
+];
 ---
-<section class="mkd-revolution-slider" style="position:relative; width:100%; overflow:hidden; background: linear-gradient(135deg, #0a847a 0%, #5b7d87 100%); min-height: 750px; display:flex; align-items:center;">
-  <div style="position:relative; z-index:2; width:100%; padding:0 50px;">
-    <div style="max-width:700px; color:#ffffff;">
-      <p style="font-size:13px; font-weight:600; text-transform:uppercase; letter-spacing:3px; margin-bottom:16px; color:#ffe361; font-family:'Lato',sans-serif;">
-        Professional Cleaning Services
-      </p>
-      <h1 style="font-size:52px; font-weight:700; line-height:1.15; margin-bottom:24px; color:#ffffff;">
-        We Clean, You Relax
-      </h1>
-      <p style="font-size:16px; margin-bottom:32px; color:rgba(255,255,255,0.85); line-height:1.7;">
-        Lorem ipsum dolor sit amet, his in zril singulis, decore commodo intellegebat no eam.
-        Mei te recusabo posidonium, ei vis autem.
-      </p>
-      <div style="display:flex; gap:16px; flex-wrap:wrap;">
-        <a href="#" class="mkd-btn mkd-btn-solid mkd-btn-medium mkd-btn-hover-solid">
-          <span class="mkd-btn-text">Our Services</span>
-          <span class="mkd-btn-helper"></span>
-        </a>
-        <a href="#" class="mkd-btn mkd-btn-outline mkd-btn-medium" style="border-color:#ffffff; color:#ffffff;">
-          <span class="mkd-btn-text">Contact Now</span>
-        </a>
+
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+/>
+
+<div id="hero-section" class="vc_row wpb_row vc_row-fluid mkd-section vc_custom_1490786306571 mkd-content-aligment-left">
+  <div class="clearfix mkd-full-section-inner">
+    <div class="wpb_column vc_column_container vc_col-sm-12">
+      <div class="vc_column-inner">
+        <div class="wpb_wrapper">
+          <div class="wpb_revslider_element wpb_content_element">
+            <div class="swiper hero-swiper">
+              <div class="swiper-wrapper">
+                {
+                  slides.map((slide) => (
+                    <div class="swiper-slide">
+                      <img
+                        class="hero-bg"
+                        src={slide.image}
+                        alt={slide.title}
+                        loading="eager"
+                        onerror="this.onerror=null;this.src='/assets/images/hero-placeholder.svg';"
+                      />
+                      <div class="hero-overlay"></div>
+                      <div class="hero-content">
+                        <h1>{slide.title}</h1>
+                        <p>{slide.subtitle}</p>
+                        <a href="#" class={slide.buttonClass}>
+                          <span class="mkd-btn-text">Richiedi il nostro team</span>
+                          <span class="mkd-btn-helper"></span>
+                        </a>
+                      </div>
+                    </div>
+                  ))
+                }
+              </div>
+              <div class="swiper-pagination"></div>
+              <div class="swiper-button-prev"></div>
+              <div class="swiper-button-next"></div>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </div>
+</div>
 
-  <!-- Slide navigation dots -->
-  <div style="position:absolute; bottom:24px; left:50%; transform:translateX(-50%); display:flex; gap:12px;">
-    <button style="width:14px; height:14px; border-radius:50%; background:#ffffff; opacity:0.9; border:none; cursor:pointer;" aria-label="Slide 1"></button>
-    <button style="width:14px; height:14px; border-radius:50%; background:transparent; border:2px solid #ffffff; opacity:0.6; cursor:pointer;" aria-label="Slide 2"></button>
-    <button style="width:14px; height:14px; border-radius:50%; background:transparent; border:2px solid #ffffff; opacity:0.6; cursor:pointer;" aria-label="Slide 3"></button>
-  </div>
-</section>
+<style is:inline>
+  #hero-section {
+    position: relative;
+  }
+
+  #hero-section .hero-swiper {
+    width: 100%;
+    height: min(850px, 72vh);
+    min-height: 520px;
+    background: #5f7f8b;
+  }
+
+  #hero-section .swiper-slide {
+    position: relative;
+    overflow: hidden;
+  }
+
+  #hero-section .hero-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  #hero-section .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(26, 52, 63, 0.45);
+  }
+
+  #hero-section .hero-content {
+    position: relative;
+    z-index: 2;
+    height: 100%;
+    width: min(1300px, 92%);
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    color: #fff;
+    gap: 16px;
+  }
+
+  #hero-section h1 {
+    margin: 0;
+    font-family: Poppins, sans-serif;
+    font-size: clamp(40px, 7vw, 120px);
+    line-height: 1.02;
+    letter-spacing: -2.5px;
+    font-weight: 700;
+    text-shadow: 0 2px 20px rgba(0, 0, 0, 0.2);
+  }
+
+  #hero-section p {
+    margin: 0 0 10px;
+    font-family: Lato, sans-serif;
+    font-size: clamp(18px, 2vw, 32px);
+    font-weight: 300;
+    line-height: 1.2;
+    color: #f5fbfd;
+  }
+
+  #hero-section .swiper-pagination-bullet {
+    width: 11px;
+    height: 11px;
+    background: rgba(255, 255, 255, 0.45);
+    opacity: 1;
+  }
+
+  #hero-section .swiper-pagination-bullet-active {
+    background: #ffdc39;
+  }
+
+  #hero-section .swiper-button-prev,
+  #hero-section .swiper-button-next {
+    color: #fff;
+  }
+
+  @media (max-width: 1024px) {
+    #hero-section .hero-swiper {
+      height: 62vh;
+      min-height: 460px;
+    }
+  }
+
+  @media (max-width: 767px) {
+    #hero-section .hero-swiper {
+      height: 56vh;
+      min-height: 380px;
+    }
+
+    #hero-section .swiper-button-prev,
+    #hero-section .swiper-button-next {
+      display: none;
+    }
+  }
+</style>
+
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script is:inline>
+  document.addEventListener("DOMContentLoaded", function () {
+    if (!window.Swiper) return;
+
+    new window.Swiper(".hero-swiper", {
+      loop: true,
+      speed: 900,
+      autoplay: {
+        delay: 4500,
+        disableOnInteraction: false,
+      },
+      effect: "fade",
+      fadeEffect: {
+        crossFade: true,
+      },
+      pagination: {
+        el: ".swiper-pagination",
+        clickable: true,
+      },
+      navigation: {
+        nextEl: ".swiper-button-next",
+        prevEl: ".swiper-button-prev",
+      },
+    });
+  });
+</script>

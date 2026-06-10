@@ -1,82 +1,110 @@
 ---
-// "Make it shine!" section with icon services
-const services = [
-  {
-    icon: 'fa fa-tint',
-    title: 'Interior & Exterior Cleaning',
-    text: 'Lorem ipsum gravida nibh vel velit auctor aliqunean sollicitudinlorem quis bibendum auci elit consequat.',
-    bgColor: '#da3a10',
-  },
-  {
-    icon: 'fa fa-star',
-    title: 'Deep Cleaning Service',
-    text: 'Lorem ipsum gravida nibh vel velit auctor aliqunean sollicitudinlorem quis bibendum auci elit consequat.',
-    bgColor: '#0a847a',
-  },
-  {
-    icon: 'fa fa-home',
-    title: 'Home & Office Cleaning',
-    text: 'Lorem ipsum gravida nibh vel velit auctor aliqunean sollicitudinlorem quis bibendum auci elit consequat.',
-    bgColor: '#5b7d87',
-  },
-];
+// "Make it shine!" section - full width text + bg image panel + red service card
 ---
-<section class="vc_row wpb_row vc_row-fluid mkd-section" style="background-color:#ffffff;">
+<div id="servizi" class="vc_row wpb_row vc_row-fluid mkd-section mkd-content-aligment-left" style="">
   <div class="clearfix mkd-full-section-inner">
-    <div class="wpb_column vc_col-sm-12">
+    <div class="wpb_column vc_column_container vc_col-sm-12 vc_col-md-12">
       <div class="vc_column-inner">
         <div class="wpb_wrapper">
+          <div class="mkd-elements-holder mkd-responsive-mode-1024">
 
-          <!-- Intro text block -->
-          <div class="mkd-elements-holder-item" style="padding: 92px 10% 90px 12%; background-color:#ffffff;">
-            <h1>Make it shine!</h1>
-            <img
-              width="172"
-              height="12"
-              src="/assets/images/h6-img-2.png"
-              alt="decoration"
-              loading="lazy"
-            />
-            <h4 style="margin-top:20px;">
-              Lorem ipsum dolor sit amet, his in zril singulis, decore commodo intellegebat no eam.
-              Mei te recusabo posidonium, ei vis.
-            </h4>
-            <div style="height:40px;"></div>
-            <a href="#" class="mkd-btn mkd-btn-solid mkd-btn-medium mkd-btn-hover-solid">
-              <span class="mkd-btn-text">About the team</span>
-              <span class="mkd-btn-helper"></span>
-            </a>
-          </div>
+            <!-- Full-width white text block -->
+            <div class="mkd-elements-holder-item mkd-width-1-1 mkd-vertical-alignment-middle mkd-horizontal-alignment-left"
+              data-item-class="mkd-elements-holder-custom-326021"
+              data-1280-1440="49px 13% 69px 7%"
+              data-1024-1280="43px 5% 65px "
+              data-768-1024="50px 56px 70px 66px"
+              data-600-768="72px 7px 90px 90px "
+              data-480="61px 11px 81px 25px">
+              <div class="mkd-elements-holder-item-inner">
+                <div class="mkd-elements-holder-item-content mkd-elements-holder-custom-326021" style="background-color:#ffffff;padding:92px 10% 90px 12%">
+                  <div class="mkd-elements-holder-item-content-inner">
 
-          <!-- Service icon cards -->
-          <div style="display:flex; flex-wrap:wrap;">
-            {services.map((service) => (
-              <div
-                class="mkd-elements-holder-item mkd-width-1-2"
-                style={`background-color:${service.bgColor}; padding:110px 21%;`}
-              >
-                <div class="mkd-iwt clearfix mkd-iwt-icon-top mkd-iwt-icon-large" style="text-align:center;">
-                  <div class="mkd-iwt-icon-holder">
-                    <span class="mkd-icon-shortcode normal" data-color="#ffffff">
-                      <i class={`mkd-icon-font-awesome ${service.icon} mkd-icon-element`}
-                         style="color:#ffffff; font-size:60px;"></i>
-                    </span>
-                  </div>
-                  <div class="mkd-iwt-content-holder">
-                    <div class="mkd-iwt-title-holder">
-                      <h3 class="mkd-iwt-title" style="color:#ffffff;">{service.title}</h3>
+                    <div class="wpb_text_column wpb_content_element">
+                      <div class="wpb_wrapper">
+                        <h1>Fai brillare ogni spazio!</h1>
+                      </div>
                     </div>
-                    <div class="mkd-iwt-text-holder">
-                      <p style="color:#ffffff;">{service.text}</p>
+
+                    <div class="wpb_single_image wpb_content_element vc_align_left">
+                      <figure class="wpb_wrapper vc_figure">
+                        <div class="vc_single_image-wrapper vc_box_border_grey">
+                          <img width="172" height="12"
+                            src="/assets/images/h6-img-2.png"
+                            class="vc_single_image-img attachment-full"
+                            alt="a" loading="lazy" title="h6-img-2">
+                        </div>
+                      </figure>
+                    </div>
+
+                    <div class="wpb_text_column wpb_content_element">
+                      <div class="wpb_wrapper">
+                        <h4>Offriamo servizi di pulizia professionale con un team affidabile, attento ai dettagli e pronto a intervenire con rapidita.</h4>
+                      </div>
+                    </div>
+
+                    <div class="vc_empty_space" style="height:40px;"><span class="vc_empty_space_inner"></span></div>
+
+                    <a href="#" target="_self" class="mkd-btn mkd-btn-solid mkd-btn-medium mkd-btn-hover-solid">
+                      <span class="mkd-btn-text">Scopri il team</span>
+                      <span class="mkd-btn-helper"></span>
+                    </a>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Left half: background image -->
+            <div class="mkd-elements-holder-item mkd-width-1-2 mkd-vertical-alignment-middle mkd-horizontal-alignment-left"
+              data-item-class="mkd-elements-holder-custom-534097"
+              data-1280-1440="205px 0%"
+              data-1024-1280="200px 0%"
+              data-768-1024="330px 0%"
+              data-600-768="300px 0%"
+              data-480="184px 0%">
+              <div class="mkd-elements-holder-item-inner">
+                <div class="mkd-elements-holder-item-content mkd-elements-holder-custom-534097"
+                  style="background-image:url(https://servicemaster.qodeinteractive.com/wp-content/uploads/2017/03/h6-img-1.jpg);padding:238px 0px;">
+                  <div class="mkd-elements-holder-item-content-inner"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right half: red service card -->
+            <div class="mkd-elements-holder-item mkd-width-1-2 mkd-vertical-alignment-middle mkd-horizontal-alignment-right"
+              data-item-class="mkd-elements-holder-custom-228515"
+              data-1280-1440="77px 18%"
+              data-1024-1280="59px 14%"
+              data-600-768="110px 27%"
+              data-480="66px 13%">
+              <div class="mkd-elements-holder-item-inner">
+                <div class="mkd-elements-holder-item-content mkd-elements-holder-custom-228515"
+                  style="background-color:#da3a10;padding:110px 21%;">
+                  <div class="mkd-elements-holder-item-content-inner">
+                    <div class="mkd-iwt clearfix mkd-iwt-icon-top mkd-iwt-icon-large" style="text-align:center">
+                      <div class="mkd-iwt-icon-holder">
+                        <span class="mkd-icon-shortcode normal" data-color="#ffffff">
+                          <i class="mkd-icon-simple-line-icon icon-drop mkd-icon-element" style="color:#ffffff;font-size:60px"></i>
+                        </span>
+                      </div>
+                      <div class="mkd-iwt-content-holder">
+                        <div class="mkd-iwt-title-holder">
+                          <h3 class="mkd-iwt-title" style="color:#ffffff">Pulizia di interni ed esterni</h3>
+                        </div>
+                        <div class="mkd-iwt-text-holder">
+                          <p style="color:#ffffff">Soluzioni complete per ambienti residenziali e commerciali, con standard elevati e risultati visibili da subito.</p>
+                        </div>
+                      </div>
                     </div>
                   </div>
                 </div>
               </div>
-            ))}
-          </div>
+            </div>
 
+          </div>
         </div>
       </div>
     </div>
   </div>
-</section>
+</div>

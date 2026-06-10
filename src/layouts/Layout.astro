@@ -1,100 +1,227 @@
 ---
-import '../styles/global.css';
+import BodyImports from "../components/BodyImports.astro";
+import "../styles/global.css";
 
 interface Props {
-  title?: string;
+    title?: string;
 }
 
-const { title = 'Cleaning Company – Service Master' } = Astro.props;
+const { title = "Impresa di pulizie – Service Master" } = Astro.props;
 ---
-<!DOCTYPE html>
-<html lang="en-US" class="yes-js js_active js">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>{title}</title>
 
-  <!-- Google Fonts: Lato + Poppins -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600&display=swap" />
+<!doctype html>
+<html lang="it-IT" class="yes-js js_active js">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>{title}</title>
 
-  <!-- Font Awesome 4.7 via CDN -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+        <script is:inline>function setREVStartSize(e){window.RSIW=window.RSIW===undefined?window.innerWidth:window.RSIW;window.RSIH=window.RSIH===undefined?window.innerHeight:window.RSIH;try{var pw=document.getElementById(e.c).parentNode.offsetWidth,newh;pw=pw===0||isNaN(pw)||(e.l=="fullwidth"||e.layout=="fullwidth")?window.RSIW:pw;e.tabw=e.tabw===undefined?0:parseInt(e.tabw);e.thumbw=e.thumbw===undefined?0:parseInt(e.thumbw);e.tabh=e.tabh===undefined?0:parseInt(e.tabh);e.thumbh=e.thumbh===undefined?0:parseInt(e.thumbh);e.tabhide=e.tabhide===undefined?0:parseInt(e.tabhide);e.thumbhide=e.thumbhide===undefined?0:parseInt(e.thumbhide);e.mh=e.mh===undefined||e.mh==""||e.mh==="auto"?0:parseInt(e.mh,0);if(e.layout==="fullscreen"||e.l==="fullscreen")newh=Math.max(e.mh,window.RSIH);else{e.gw=Array.isArray(e.gw)?e.gw:[e.gw];for(var i in e.rl)if(e.gw[i]===undefined||e.gw[i]===0)e.gw[i]=e.gw[i-1];e.gh=e.el===undefined||e.el===""||( Array.isArray(e.el)&&e.el.length==0)?e.gh:e.el;e.gh=Array.isArray(e.gh)?e.gh:[e.gh];for(var i in e.rl)if(e.gh[i]===undefined||e.gh[i]===0)e.gh[i]=e.gh[i-1];var nl=new Array(e.rl.length),ix=0,sl;e.tabw=e.tabhide>=pw?0:e.tabw;e.thumbw=e.thumbhide>=pw?0:e.thumbw;e.tabh=e.tabhide>=pw?0:e.tabh;e.thumbh=e.thumbhide>=pw?0:e.thumbh;for(var i in e.rl)nl[i]=e.rl[i]<window.RSIW?0:e.rl[i];sl=nl[0];for(var i in nl)if(sl>nl[i]&&nl[i]>0){sl=nl[i];ix=i;}var m=pw>(e.gw[ix]+e.tabw+e.thumbw)?1:(pw-(e.tabw+e.thumbw))/(e.gw[ix]);newh=(e.gh[ix]*m)+(e.tabh+e.thumbh);}var el=document.getElementById(e.c);if(el!==null&&el)el.style.height=newh+"px";el=document.getElementById(e.c+"_wrapper");if(el!==null&&el){el.style.height=newh+"px";el.style.display="block";}}catch(e){console.log("Failure at Presize of Slider:"+e);}}</script>
 
-  <!-- Ionicons via CDN -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/ionicons/2.0.1/css/ionicons.min.css" />
+        <!-- Google Fonts: Lato + Poppins -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            rel="stylesheet"
+            href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Poppins:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300;1,400;1,500;1,600&display=swap"
+        />
 
-  <!-- Theme CSS assets (order matters) -->
-  <link rel="stylesheet" href="/assets/css/style.min.css" />
-  <link rel="stylesheet" href="/assets/css/wc-blocks-vendors-style.css" />
-  <link rel="stylesheet" href="/assets/css/wc-blocks-style.css" />
-  <link rel="stylesheet" href="/assets/css/styles.css" />
-  <link rel="stylesheet" href="/assets/css/rbt-modules.css" />
-  <link rel="stylesheet" href="/assets/css/style.css" />
-  <link rel="stylesheet" href="/assets/css/plugins.min.css" />
-  <link rel="stylesheet" href="/assets/css/mediaelementplayer-legacy.min.css" />
-  <link rel="stylesheet" href="/assets/css/wp-mediaelement.min.css" />
-  <link rel="stylesheet" href="/assets/css/woocommerce.min.css" />
-  <link rel="stylesheet" href="/assets/css/modules.min.css" />
-  <link rel="stylesheet" href="/assets/css/style(1).min.css" />
-  <link rel="stylesheet" href="/assets/css/style(1).css" />
-  <link rel="stylesheet" href="/assets/css/style(2).css" />
-  <link rel="stylesheet" href="/assets/css/simple-line-icons.css" />
-  <link rel="stylesheet" href="/assets/css/dripicons.css" />
-  <link rel="stylesheet" href="/assets/css/blog.min.css" />
-  <link rel="stylesheet" href="/assets/css/modules-responsive.min.css" />
-  <link rel="stylesheet" href="/assets/css/blog-responsive.min.css" />
-  <link rel="stylesheet" href="/assets/css/woocommerce-responsive.min.css" />
-  <link rel="stylesheet" href="/assets/css/style_dynamic_responsive.css" />
-  <link rel="stylesheet" href="/assets/css/style_dynamic.css" />
-  <link rel="stylesheet" href="/assets/css/js_composer.min.css" />
-  <link rel="stylesheet" href="/assets/css/rs6.css" />
-  <link rel="stylesheet" href="/assets/css/google-fonts.css" />
+        <!-- Font Awesome 4.7 via CDN -->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css"
+        />
 
-  <!-- Global styles override -->
-  <style is:global>
-    /* Custom CSS from original */
-    .mkd-vertical-align-containers {
-      padding: 0 50px;
-    }
-    @media (max-width: 1024px) {
-      .mkd-content {
-        margin-top: -75px !important;
-      }
-    }
-    .mkd-page-header .mkd-search-opener,
-    .mkd-side-menu-button-opener {
-      color: #fff;
-    }
-    .vc_custom_1490786306571 { background-color: #5b7d87 !important; }
+        <!-- Ionicons via CDN -->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/ionicons/2.0.1/css/ionicons.min.css"
+        />
 
-    /* Page-specific overrides */
-    .page-id-12706.mkd-header-standard .mkd-menu-area { background-color: rgba(255, 255, 255, 0); }
-    .page-id-12706 .mkd-main-menu > ul > li > a { color: #ffffff; }
-    .page-id-12706 .mkd-main-menu > ul > li:hover > a { color: #161616; }
-    .page-id-12706 .mkd-main-menu > ul > li.mkd-active-item > a { color: #161616; }
-    .page-id-12706 .mkd-main-menu > ul > li:hover > a span.item_inner { background-color: #ffdc39; }
-    .page-id-12706 .mkd-main-menu > ul > li.mkd-active-item > a span.item_inner { background-color: #ffdc39; }
-    .page-id-12706 .mkd-content .mkd-content-inner > .mkd-container > .mkd-container-inner,
-    .page-id-12706 .mkd-content .mkd-content-inner > .mkd-full-width > .mkd-full-width-inner { padding: 0px; }
-    .page-id-12706 .mkd-content .mkd-content-inner > .mkd-container,
-    .page-id-12706 .mkd-content .mkd-content-inner > .mkd-full-width,
-    .page-id-12706 .mkd-content { background-color: #eef3f4; }
+        <!-- Theme CSS assets (order matters) -->
+        <link rel="stylesheet" href="/assets/css/style.min.css" />
+        <link rel="stylesheet" href="/assets/css/wc-blocks-vendors-style.css" />
+        <link rel="stylesheet" href="/assets/css/wc-blocks-style.css" />
+        <link rel="stylesheet" href="/assets/css/styles.css" />
+        <link rel="stylesheet" href="/assets/css/rbt-modules.css" />
+        <link rel="stylesheet" href="/assets/css/style.css" />
+        <link rel="stylesheet" href="/assets/css/plugins.min.css" />
+        <link
+            rel="stylesheet"
+            href="/assets/css/mediaelementplayer-legacy.min.css"
+        />
+        <link rel="stylesheet" href="/assets/css/wp-mediaelement.min.css" />
+        <link rel="stylesheet" href="/assets/css/woocommerce.min.css" />
+        <link rel="stylesheet" href="/assets/css/modules.min.css" />
+        <link rel="stylesheet" href="/assets/css/style(1).min.css" />
+        <link rel="stylesheet" href="/assets/css/style(1).css" />
+        <link rel="stylesheet" href="/assets/css/style(2).css" />
+        <link rel="stylesheet" href="/assets/css/simple-line-icons.css" />
+        <link rel="stylesheet" href="/assets/css/dripicons.css" />
+        <link rel="stylesheet" href="/assets/css/blog.min.css" />
+        <link rel="stylesheet" href="/assets/css/modules-responsive.min.css" />
+        <link rel="stylesheet" href="/assets/css/blog-responsive.min.css" />
+        <link
+            rel="stylesheet"
+            href="/assets/css/woocommerce-responsive.min.css"
+        />
+        <link
+            rel="stylesheet"
+            href="/assets/css/style_dynamic_responsive.css"
+        />
+        <link rel="stylesheet" href="/assets/css/style_dynamic.css" />
+        <link rel="stylesheet" href="/assets/css/js_composer.min.css" />
+        <link rel="stylesheet" href="/assets/css/rs6.css" />
+        <link rel="stylesheet" href="/assets/css/google-fonts.css" />
 
-    /* Chrome Fix */
-    .mkd-vertical-align-containers .mkd-position-center:before,
-    .mkd-vertical-align-containers .mkd-position-left:before,
-    .mkd-vertical-align-containers .mkd-position-right:before {
-      margin-right: 0;
-    }
-    @media only screen and (min-width: 769px) and (max-width: 1024px) {
-      .mkd-revolution-slider { margin-top: -50px; }
-    }
-    body:not(.page-template-landing-page) .mkd-smooth-transition-loader { display: none !important; }
-  </style>
-</head>
-<body class="page-template page-template-full-width page-template-full-width-php page page-id-12706 theme-servicemaster mkd-core-1.2.1 woocommerce-js servicemaster-ver-1.4 mkd-smooth-page-transitions mkd-mimic-ajax mkd-grid-1300 mkd-blog-installed mkd-boxed-widgets mkd-fullwidth-footer mkd-header-standard mkd-sticky-header-on-scroll-up mkd-default-mobile-header mkd-sticky-up-mobile-header mkd-dropdown-default mkd-full-width-wide-menu mkd-header-standard-shadow-disable mkd-header-standard-in-grid-shadow-disable mkd-fullscreen-search mkd-fullscreen-search-with-bg-image mkd-search-fade mkd-side-menu-slide-from-right wpb-js-composer js-comp-ver-6.10.0 vc_responsive">
-  <slot />
-</body>
+        <!-- Global styles override -->
+        <style is:global>
+            /* Custom CSS from original */
+            .mkd-vertical-align-containers {
+                padding: 0 50px;
+            }
+            @media (max-width: 1024px) {
+                .mkd-content {
+                    margin-top: -75px !important;
+                }
+            }
+            .mkd-page-header .mkd-search-opener,
+            .mkd-side-menu-button-opener {
+                color: #fff;
+            }
+            .vc_custom_1490786306571 {
+                background-color: #5b7d87 !important;
+            }
+
+            /* Page-specific overrides */
+            .page-id-12706.mkd-header-standard .mkd-menu-area {
+                background-color: rgba(255, 255, 255, 0);
+            }
+            .page-id-12706 .mkd-main-menu > ul > li > a {
+                color: #ffffff;
+            }
+            .page-id-12706 .mkd-main-menu > ul > li:hover > a {
+                color: #161616;
+            }
+            .page-id-12706 .mkd-main-menu > ul > li.mkd-active-item > a {
+                color: #161616;
+            }
+            .page-id-12706 .mkd-main-menu > ul > li:hover > a span.item_inner {
+                background-color: #ffdc39;
+            }
+            .page-id-12706
+                .mkd-main-menu
+                > ul
+                > li.mkd-active-item
+                > a
+                span.item_inner {
+                background-color: #ffdc39;
+            }
+            .page-id-12706
+                .mkd-content
+                .mkd-content-inner
+                > .mkd-container
+                > .mkd-container-inner,
+            .page-id-12706
+                .mkd-content
+                .mkd-content-inner
+                > .mkd-full-width
+                > .mkd-full-width-inner {
+                padding: 0px;
+            }
+            .page-id-12706 .mkd-content .mkd-content-inner > .mkd-container,
+            .page-id-12706 .mkd-content .mkd-content-inner > .mkd-full-width,
+            .page-id-12706 .mkd-content {
+                background-color: #eef3f4;
+            }
+
+            /* Chrome Fix */
+            .mkd-vertical-align-containers .mkd-position-center:before,
+            .mkd-vertical-align-containers .mkd-position-left:before,
+            .mkd-vertical-align-containers .mkd-position-right:before {
+                margin-right: 0;
+            }
+            @media only screen and (min-width: 769px) and (max-width: 1024px) {
+                .mkd-revolution-slider {
+                    margin-top: -50px;
+                }
+            }
+            body:not(.page-template-landing-page)
+                .mkd-smooth-transition-loader {
+                display: none !important;
+            }
+        </style>
+    </head>
+    <body
+        class="page-template page-template-full-width page-template-full-width-php page page-id-12706 theme-servicemaster mkd-core-1.2.1 woocommerce-js servicemaster-ver-1.4 mkd-smooth-page-transitions mkd-mimic-ajax mkd-grid-1300 mkd-blog-installed mkd-boxed-widgets mkd-fullwidth-footer mkd-header-standard mkd-sticky-header-on-scroll-up mkd-default-mobile-header mkd-sticky-up-mobile-header mkd-dropdown-default mkd-full-width-wide-menu mkd-header-standard-shadow-disable mkd-header-standard-in-grid-shadow-disable mkd-fullscreen-search mkd-fullscreen-search-with-bg-image mkd-search-fade mkd-side-menu-slide-from-right mkd-woocommerce-columns-4 mkd-woo-single-has-zoom mkd-woo-single-has-pretty-photo wpb-js-composer js-comp-ver-6.10.0 vc_responsive elementor-default elementor-kit-16176"
+        itemscope=""
+        itemtype="http://schema.org/WebPage"
+    >
+        <!-- Side menu panel (slides from right on hamburger click) -->
+        <section class="mkd-side-menu right" tabindex="0">
+            <div class="mkd-close-side-menu-holder">
+                <div class="mkd-close-side-menu-holder-inner">
+                    <a href="#" target="_self" class="mkd-close-side-menu">
+                        <span aria-hidden="true" class="icon_close"></span>
+                    </a>
+                </div>
+            </div>
+            <div id="text-14" class="widget mkd-sidearea widget_text">
+                <div class="textwidget">
+                    <a href="#"><img src="/assets/images/logo-sidearea.png" alt="a" /></a>
+                </div>
+            </div>
+            <div id="text-17" class="widget mkd-sidearea widget_text">
+                <div class="textwidget">
+                    <div style="margin-top:-7px;">
+                        Offriamo servizi professionali con attenzione, precisione e un team pronto a intervenire rapidamente in ogni ambiente.
+                    </div>
+                </div>
+            </div>
+            <div id="text-16" class="widget mkd-sidearea widget_text">
+                <div class="textwidget">
+                    <div style="margin-top:25px;">
+                        <div class="mkd-iwt clearfix mkd-iwt-icon-left mkd-iwt-icon-tiny">
+                            <div class="mkd-iwt-icon-holder">
+                                <span class="mkd-icon-shortcode normal" data-color="#cdcdcd">
+                                    <i class="mkd-icon-font-awesome fa fa-phone-square mkd-icon-element" style="color:#cdcdcd;font-size:21px"></i>
+                                </span>
+                            </div>
+                            <div class="mkd-iwt-content-holder" style="padding:5px 0px 0px 40px">
+                                <div class="mkd-iwt-title-holder">
+                                    <h6 class="mkd-iwt-title">1-677-124-44227</h6>
+                                </div>
+                                <div class="mkd-iwt-text-holder"><p></p></div>
+                            </div>
+                        </div>
+                        <div class="mkd-iwt clearfix mkd-iwt-icon-left mkd-iwt-icon-tiny">
+                            <div class="mkd-iwt-icon-holder">
+                                <span class="mkd-icon-shortcode normal" data-color="#cdcdcd">
+                                    <i class="mkd-icon-font-awesome fa fa-envelope mkd-icon-element" style="color:#cdcdcd;font-size:21px"></i>
+                                </span>
+                            </div>
+                            <div class="mkd-iwt-content-holder" style="padding:5px 0px 0px 40px">
+                                <div class="mkd-iwt-title-holder">
+                                    <h6 class="mkd-iwt-title">info@servicemaster.com</h6>
+                                </div>
+                                <div class="mkd-iwt-text-holder"><p></p></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Page transition loader (hidden by CSS for non-landing pages) -->
+        <div class="mkd-smooth-transition-loader mkd-mimic-ajax">
+            <div class="mkd-st-loader">
+                <div class="mkd-st-loader1">
+                    <div class="pulse"></div>
+                </div>
+            </div>
+        </div>
+
+        <slot />
+        <BodyImports />
+    </body>
 </html>

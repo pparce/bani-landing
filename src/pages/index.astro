@@ -7,11 +7,11 @@ import FeaturesSection from '../components/FeaturesSection.astro';
 import ProgressSection from '../components/ProgressSection.astro';
 import TeamSection from '../components/TeamSection.astro';
 import CTASection from '../components/CTASection.astro';
-import SeparatorSection from '../components/SeparatorSection.astro';
 import Footer from '../components/Footer.astro';
 ---
 <Layout title="Cleaning Company – Service Master">
   <div class="mkd-wrapper">
+    <div class="mkd-cover"></div>
     <div class="mkd-wrapper-inner">
 
       <Header />
@@ -20,17 +20,20 @@ import Footer from '../components/Footer.astro';
         <div class="mkd-content-inner">
           <div class="mkd-full-width">
             <div class="mkd-full-width-inner">
+              <div class="mkd-grid-row">
+                <div class="mkd-page-content-holder mkd-grid-col-12">
               <section class="wpb-content-wrapper">
 
                 <Hero />
                 <ServicesSection />
-                <SeparatorSection />
                 <FeaturesSection />
                 <ProgressSection />
                 <TeamSection />
                 <CTASection />
 
               </section>
+                </div>
+              </div>
             </div>
           </div>
         </div>

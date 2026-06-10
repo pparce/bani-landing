@@ -1,42 +1,141 @@
 ---
-const progressBars = [
-  { title: 'Scheduled Daily Service', percent: 67 },
-  { title: 'Marketing', percent: 90 },
-  { title: 'Development', percent: 77 },
-  { title: 'Customer Satisfaction', percent: 95 },
-];
+// Progress bars + image panel + Reliable team section
 ---
-<section class="vc_row wpb_row vc_row-fluid mkd-section mkd-content-aligment-left">
+<div id="risultati" class="vc_row wpb_row vc_row-fluid mkd-section mkd-content-aligment-left" style="">
   <div class="clearfix mkd-full-section-inner">
-    <div class="wpb_column vc_col-sm-12">
+    <div class="wpb_column vc_column_container vc_col-sm-12">
       <div class="vc_column-inner">
         <div class="wpb_wrapper">
           <div class="mkd-elements-holder mkd-responsive-mode-1024">
 
-            <div
-              class="mkd-elements-holder-item mkd-width-1-1"
-              style="background-color:#0a847a; padding:142px 11%;"
-            >
+            <!-- Full-width teal progress bars block -->
+            <div class="mkd-elements-holder-item mkd-width-1-1 mkd-vertical-alignment-middle mkd-horizontal-alignment-center"
+              data-item-class="mkd-elements-holder-custom-729978"
+              data-1280-1440="110px 7% "
+              data-1024-1280="105px 8% "
+              data-600-768="142px 9%"
+              data-480="96px 6%">
               <div class="mkd-elements-holder-item-inner">
-                <div class="mkd-elements-holder-item-content">
+                <div class="mkd-elements-holder-item-content mkd-elements-holder-custom-729978"
+                  style="background-color:#0a847a;padding:142px 11%;">
                   <div class="mkd-elements-holder-item-content-inner">
 
-                    {progressBars.map((bar) => (
-                      <div class="mkd-progress-bar" style="margin-bottom:30px;">
-                        <h6 class="mkd-progress-title-holder clearfix">
-                          <span class="mkd-progress-title" style="color:#ffffff;">{bar.title}</span>
-                          <span class="mkd-progress-number-wrapper" style="float:right;">
-                            <span class="mkd-percent" style="color:#ffffff;">{bar.percent}%</span>
+                    <div class="mkd-progress-bar">
+                      <h6 class="mkd-progress-title-holder clearfix">
+                        <span class="mkd-progress-title" style="color:#ffffff">Servizi programmati giornalieri</span>
+                        <span class="mkd-progress-number-wrapper" style="opacity:1;">
+                          <span class="mkd-progress-number" style="left:67%;">
+                            <span class="mkd-percent" style="color:#ffffff">67</span>
                           </span>
-                        </h6>
-                        <div class="mkd-progress-content-outer" style="background-color:rgba(242,242,242,0.3); height:6px; border-radius:3px; margin-top:8px;">
-                          <div
-                            class="mkd-progress-content"
-                            style={`background-color:#ffe361; width:${bar.percent}%; height:100%; border-radius:3px;`}
-                          ></div>
-                        </div>
+                        </span>
+                      </h6>
+                      <div class="mkd-progress-content-outer" style="background-color:rgba(242,242,242,0.3)">
+                        <div data-percentage="67" class="mkd-progress-content" style="background-color:rgb(255,227,97);width:67%;"></div>
                       </div>
-                    ))}
+                    </div>
+
+                    <div class="mkd-progress-bar">
+                      <h6 class="mkd-progress-title-holder clearfix">
+                        <span class="mkd-progress-title" style="color:#ffffff">Organizzazione</span>
+                        <span class="mkd-progress-number-wrapper" style="opacity:1;">
+                          <span class="mkd-progress-number" style="left:90%;">
+                            <span class="mkd-percent" style="color:#ffffff">90</span>
+                          </span>
+                        </span>
+                      </h6>
+                      <div class="mkd-progress-content-outer" style="background-color:rgba(242,242,242,0.3)">
+                        <div data-percentage="90" class="mkd-progress-content" style="background-color:rgb(255,227,97);width:90%;"></div>
+                      </div>
+                    </div>
+
+                    <div class="mkd-progress-bar">
+                      <h6 class="mkd-progress-title-holder clearfix">
+                        <span class="mkd-progress-title" style="color:#ffffff">Sviluppo</span>
+                        <span class="mkd-progress-number-wrapper" style="opacity:1;">
+                          <span class="mkd-progress-number" style="left:75%;">
+                            <span class="mkd-percent" style="color:#ffffff">75</span>
+                          </span>
+                        </span>
+                      </h6>
+                      <div class="mkd-progress-content-outer" style="background-color:rgba(242,242,242,0.3)">
+                        <div data-percentage="75" class="mkd-progress-content" style="background-color:rgb(255,227,97);width:75%;"></div>
+                      </div>
+                    </div>
+
+                    <div class="mkd-progress-bar">
+                      <h6 class="mkd-progress-title-holder clearfix">
+                        <span class="mkd-progress-title" style="color:#ffffff">Esperienza cliente</span>
+                        <span class="mkd-progress-number-wrapper" style="opacity:1;">
+                          <span class="mkd-progress-number" style="left:62%;">
+                            <span class="mkd-percent" style="color:#ffffff">62</span>
+                          </span>
+                        </span>
+                      </h6>
+                      <div class="mkd-progress-content-outer" style="background-color:rgba(242,242,242,0.3)">
+                        <div data-percentage="62" class="mkd-progress-content" style="background-color:rgb(255,227,97);width:62%;"></div>
+                      </div>
+                    </div>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Left half: background image (h6-img-6) -->
+            <div class="mkd-elements-holder-item mkd-width-1-2 mkd-vertical-alignment-middle mkd-horizontal-alignment-center"
+              data-item-class="mkd-elements-holder-custom-956687"
+              data-1280-1440="186px 0px"
+              data-1024-1280="170px 0px"
+              data-768-1024="330px 0px"
+              data-600-768="260px 0px"
+              data-480="188px 0px">
+              <div class="mkd-elements-holder-item-inner">
+                <div class="mkd-elements-holder-item-content mkd-elements-holder-custom-956687"
+                  style="background-image:url(https://servicemaster.qodeinteractive.com/wp-content/uploads/2017/03/h6-img-6.jpg);padding:237px 0px;">
+                  <div class="mkd-elements-holder-item-content-inner"></div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right half: Reliable team content (eef3f4) -->
+            <div class="mkd-elements-holder-item mkd-width-1-2 mkd-vertical-alignment-middle mkd-horizontal-alignment-center"
+              data-item-class="mkd-elements-holder-custom-925349"
+              data-1280-1440="75px 10%"
+              data-1024-1280="70px 10%"
+              data-768-1024="88px 10%"
+              data-600-768="99px 10% "
+              data-480="58px 8%">
+              <div class="mkd-elements-holder-item-inner">
+                <div class="mkd-elements-holder-item-content mkd-elements-holder-custom-925349"
+                  style="background-color:#eef3f4;padding:107px 10%;">
+                  <div class="mkd-elements-holder-item-content-inner">
+
+                    <div class="mkd-custom-font-holder" style="font-family:Lato;font-size:14px;font-weight:400;color:#161616;">
+                      INSIEME A NOI
+                    </div>
+
+                    <div class="wpb_text_column wpb_content_element">
+                      <div class="wpb_wrapper">
+                        <h2 style="text-align:center;"><span style="color:#161616;">Team affidabile</span></h2>
+                      </div>
+                    </div>
+
+                    <div class="mkd-separator-holder clearfix mkd-separator-center">
+                      <div class="mkd-separator" style="border-color:#0a847a;width:75px;border-bottom-width:2px;border-bottom-style:solid;"></div>
+                    </div>
+
+                    <div class="wpb_text_column wpb_content_element">
+                      <div class="wpb_wrapper">
+                        <p style="text-align:center;">Un gruppo preparato, puntuale e coordinato per offrire interventi efficaci in ogni situazione.</p>
+                      </div>
+                    </div>
+
+                    <div class="vc_empty_space" style="height:30px;"><span class="vc_empty_space_inner"></span></div>
+
+                    <a href="#" target="_self" class="mkd-btn mkd-btn-solid mkd-btn-medium mkd-btn-hover-solid">
+                      <span class="mkd-btn-text">Contattaci ora</span>
+                      <span class="mkd-btn-helper"></span>
+                    </a>
 
                   </div>
                 </div>
@@ -48,4 +147,4 @@ const progressBars = [
       </div>
     </div>
   </div>
-</section>
+</div>
